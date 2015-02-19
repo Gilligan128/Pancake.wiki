@@ -5,6 +5,7 @@ This is Pancake. Like, Puppet or Chef it lets you set the desired state, only in
 # Phases
 There are three main phases to Pancake:
 
-1. [Configuration](Config) - Sets up the global config, registers Providers, customizes the process.
-1. [Resource Registration] - Registers all Resources to be managed.
-1. [Serving] - Applies all the necessary changes to synchronize resources.
+1. [Configuration](Configuration) - Sets up the global config, registers Providers, customizes the process.
+1. [Resource Registration](Resources) - Registers all Resources to be managed.
+1. [Serving](Serving) - Applies all the necessary changes to synchronize resources.
+
